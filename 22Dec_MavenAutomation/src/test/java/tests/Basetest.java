@@ -15,5 +15,6 @@ public class Basetest {
 	{
 	
 		WebDriver driver = new ChromeDriver();
+		driver.get("https:astrovidhn.com");
 	}
 }
